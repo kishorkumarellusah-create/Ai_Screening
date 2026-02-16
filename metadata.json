@@ -1,0 +1,6 @@
+
+{
+  "name": "HireAI: Intelligent Candidate Screening",
+  "description": "An enterprise-grade candidate screening platform that leverages Gemini AI to match resumes against job descriptions, automate fit analysis, and streamline the hiring workflow.",
+  "requestFramePermissions": ["camera", "microphone"]
+}
